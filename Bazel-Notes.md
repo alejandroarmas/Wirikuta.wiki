@@ -1,1 +1,0 @@
-This is where the notes on Bazel will be located.
