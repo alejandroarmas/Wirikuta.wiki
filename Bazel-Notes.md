@@ -37,3 +37,4 @@ Each build file is evaluated using the Starlark language. Cannot perform I/O in 
 
 Controls how one may use your target inside of an attribute, such as `deps` in the `cc_library` rule. Visibility is only allowed if targets `A`, `B` are inside of the same package, or `A` grants the package of `B` visibility. **Packages are the unit of granularity** for controlling access. It is controlled using the visibility attribute for a target. For [example](https://bazel.build/concepts/visibility#visibility-specifications)
 
+A cleaner way of having several targets visible to the same set of packages, use a `package_group`. 
